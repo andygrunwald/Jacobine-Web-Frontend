@@ -1,3 +1,8 @@
+> [!WARNING]
+> **This repository is archived (December 2026).**
+> It has not been actively developed for several years and I no longer use or maintain it.
+> The code stays available for reference; feel free to fork it if you want to continue the work.
+
 # TYPO3-Analytics (Web)
 
 This is the frontend for the [TYPO3 Analytics](https://github.com/andygrunwald/TYPO3-Analytics) project. For more details please have a look at the [TYPO3 Analytics](https://github.com/andygrunwald/TYPO3-Analytics) project repository.
